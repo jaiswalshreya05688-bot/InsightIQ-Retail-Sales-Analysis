@@ -41,7 +41,7 @@ The dataset includes information such as region, sales, profit, category, order 
 
 ## Live Project
 
-**Tableau Public Link:** [Paste your Tableau Public link here]
+**Tableau Public Link:** https://public.tableau.com/views/InsightIQ_Retail_Sales_Analysis/SalesbyRegion?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 ## Conclusion
 
